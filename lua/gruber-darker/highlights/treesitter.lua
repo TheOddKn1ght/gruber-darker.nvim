@@ -168,6 +168,7 @@ M.highlights.text = Highlight.new("@text", { link = vim_hl.normal })
 ---bold text
 M.highlights.text_strong = Highlight.new("@text.strong", { link = vim_hl.bold })
 ---text with emphasis
+M.highlights.markup_italic = Highlight.new("@markup.italic", { link = vim_hl.italic })
 M.highlights.text_emphasis = Highlight.new("@text.emphasis", { link = vim_hl.italic })
 ---underlined text
 M.highlights.text_underline = Highlight.new("@text.underline", { link = vim_hl.underlined })
